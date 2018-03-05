@@ -1,58 +1,58 @@
 ### old angular -> component:
 
-* [ ] keyPairCloudFormController''
+* [ ] keyPairCloudFormController  
     Compute -> Cloud -> Key Pairs -> Configuration
 
-* [ ] cloudNetworkFormController''
+* [ ] cloudNetworkFormController  
     Network -> Networks -> Configuration
 
-* [ ] cloudSubnetFormController''
+* [ ] cloudSubnetFormController  
     Network -> Subnets -> Configuration
 
-* [ ] cloudTenantFormController_''
+* [ ] cloudTenantFormController  
     Compute -> Cloud -> Tenants -> Configuration
 
-* [ ] cloudVolumeFormController''
+* [ ] cloudVolumeFormController  
     Storage -> Block Storage -> Volumes -> Configuration
 
-* [ ] cloudVolumeBackupFormController''
+* [ ] cloudVolumeBackupFormController  
     Storage -> Block Storage -> Volume Backups
 
-* [ ] EmsKeypairController''
+* [ ] EmsKeypairController  
     Compute -> Cloud -> Key Pairs -> Configuration
 
-* [ ] flavorFormController''
+* [ ] flavorFormController  
     Compute -> Cloud -> Flavors -> Configuration
 
-* [ ] floatingIpFormController''
+* [ ] floatingIpFormController  
     Networks -> Floating IPs -> Configuration
 
-* [ ] networkRouterFormController''
+* [ ] networkRouterFormController  
     Networks -> Network Routers -> Configuration
 
-* [ ] diagnosticsDatabaseFormController''
+* [ ] diagnosticsDatabaseFormController  
     Administrator -> Configuration -> Diagnostics-> Region -> Database
 
-* [ ] logCollectionFormController''
+* [ ] logCollectionFormController  
     Administrator -> Configuration -> Diagnostics-> Server -> Collect Logs -> Edit
 
-* [ ] ownershipFormController''
+* [ ] ownershipFormController  
     services -> My Services -> choose one -> Configuration -> Set Ownership
 
-* [ ] retirementFormController''
+* [ ] retirementFormController  
     services -> My Services -> choose one -> Lifecycle -> Set Retirement …
 
-* [ ] securityGroupFormController''
+* [ ] securityGroupFormController  
     Network -> Security group
 
-* [ ] serviceFormController''
+* [ ] serviceFormController  
     Services -> My Services -> choose one -> Configuration -> Edit this Service
 
-* [ ] vmCloudEvacuateFormController''
+* [ ] vmCloudEvacuateFormController  
    Compute -> Cloud -> Instances -> choose one -> Lifecycle -> Evacuate …
 
-* [ ] vmCloudLiveMigrateFormController''
+* [ ] vmCloudLiveMigrateFormController  
    Compute -> Cloud -> Instances -> choose one -> Lifecycle -> Migrate …
 
-* [ ] vmCloudResizeFormController''
+* [ ] vmCloudResizeFormController  
   Compute -> Cloud -> Instances -> check one -> Configuration -> Reconfigure selected Instance
