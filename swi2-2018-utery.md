@@ -36,7 +36,7 @@
     app/views/layouts/angular-bootstrap/_auth_keypair_angular_bootstrap.html.haml  
     Compute -> Cloud -> Key Pairs -> Configuration
 
-* [ ] flavorFormController 
+* [ ] flavorFormController  
     app/views/flavor/_flavor_form.html.haml  
     Compute -> Cloud -> Flavors -> Configuration
 
